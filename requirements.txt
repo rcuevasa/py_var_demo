@@ -1,0 +1,16 @@
+# Python Variable Types Demo Requirements
+# Install with: pip install -r requirements.txt
+
+# Required for loading environment variables from .env file
+python-dotenv>=0.19.0
+
+# Note: curses and tkinter are part of the Python standard library
+# and don't need to be installed via pip, but they may need
+# to be installed system-level on some Linux distributions:
+#
+# For curses (usually included with Python):
+# sudo apt-get install libncurses5-dev  # On Debian/Ubuntu
+#
+# For tkinter (if not available):
+# sudo apt-get install python3-tk       # On Debian/Ubuntu
+# sudo yum install python3-tkinter     # On CentOS/RHEL/Fedora
